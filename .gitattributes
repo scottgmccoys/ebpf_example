@@ -1,0 +1,3 @@
+# Keep LF endings so the Makefile and sources work in WSL even when checked out on Windows
+* text=auto eol=lf
+*.pdf binary

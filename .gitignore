@@ -1,0 +1,6 @@
+# build output
+*.o
+*.skel.h
+vmlinux.h
+execsnoop
+ringbuf_demo
